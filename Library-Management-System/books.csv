@@ -1,0 +1,61 @@
+book_id,title,author,genre,year,available
+B001,Secret Machine,Arjun Mehta,Biography,2005,False
+B002,Secret Garden,Arjun Ghosh,Computing,2007,True
+B003,Endless Garden,Ananya Ghosh,Computing,1999,True
+B004,The Silent Ocean,Meera Gupta,Science,2018,True
+B005,Final Code,Kavya Nair,,2018,True
+B006,Golden River,Aditya Das,Mathematics,2007,True
+B007,The Silent Garden,Vikram Singh,Science,2011,False
+B008,Broken River,Rohan Verma,Poetry,1996,True
+B009,Lost Code,Nikhil Verma,Science,2015,True
+B010,Broken Letter,Priya Ghosh,Computing,2014,False
+B011,Broken Empire,Rahul Das,Computing,2014,True
+B012,Lost River,Rohan Nair,History,2012,True
+B013,Golden Code,Nikhil Sharma,Biography,2018,True
+B014,Golden Mountain,Rahul Ghosh,Mathematics,2019,True
+B015,Broken Machine,Meera Ghosh,History,1998,True
+B016,Secret Code,Meera Das,Science,2009,True
+B017,Secret Letter,Asha Joshi,Biography,2003,True
+B018,Endless Machine,Kavya Gupta,,2024,True
+B019,Broken Mountain,Rahul Ghosh,History,2021,True
+B020,Modern Star,Sneha Nair,Mathematics,2001,False
+B021,Modern River,Priya Reddy,Poetry,2000,True
+B022,Hidden Garden,Kavya Nair,Fiction,2014,False
+B023,Modern Machine,Vikram Patel,Fiction,1998,True
+B024,Endless Mountain,Ananya Reddy,Poetry,2020,True
+B025,Ancient River,Meera Singh,Fiction,2002,True
+B026,Secret Ocean,Ananya Mehta,Fiction,1997,True
+B027,Ancient Empire,Karan Patel,Poetry,1997,False
+B028,Hidden Mountain,Pooja Nair,Poetry,1999,True
+B029,Ancient Star,Priya Ghosh,Computing,2025,True
+B030,Modern Empire,Kavya Gupta,History,2011,True
+B031,The Silent Letter,Nikhil Mehta,Computing,2025,True
+B032,Secret Star,Arjun Nair,Poetry,2018,True
+B033,Golden Ocean,Karan Singh,Biography,2004,True
+B034,Final Empire,Neha Ghosh,,2006,True
+B035,Broken Journey,Rohan Nair,Computing,1998,True
+B036,Secret Journey,Arjun Singh,Fiction,2005,False
+B037,Endless Letter,Asha Mehta,Mathematics,2002,True
+B038,Golden Machine,Aditya Singh,Fiction,1997,True
+B039,Ancient Code,Karan Ghosh,Fiction,2002,True
+B040,Lost Machine,Rahul Sharma,Poetry,2005,True
+B041,Modern Mountain,Rahul Nair,Science,2003,True
+B042,Hidden Empire,Sneha Patel,Science,2012,True
+B043,Modern Ocean,Priya Joshi,Mathematics,2013,True
+B044,Secret River,Rohan Singh,Poetry,2010,True
+B045,Lost Letter,Pooja Das,Science,1998,False
+B046,Final Mountain,Rahul Ghosh,Computing,2006,True
+B047,Final Garden,Neha Das,Computing,2022,False
+B048,Final River,Karan Sharma,Biography,2015,True
+B049,The Silent Star,Sneha Verma,Fiction,2007,False
+B050,Modern Journey,Karan Reddy,Poetry,2022,True
+B051,Endless Ocean,Rahul Singh,Science,2001,True
+B052,Secret Mountain,Kavya Patel,Science,2008,False
+B053,The Silent Machine,Priya Iyer,Computing,2002,True
+B054,Golden Garden,Nikhil Verma,Computing,2020,True
+B055,Lost Mountain,Nikhil Nair,Fiction,1996,True
+B056,Modern Letter,Sneha Nair,Poetry,1995,False
+B057,Golden Letter,Rahul Singh,Science,2008,True
+B058,Final Letter,Rohan Patel,Science,2022,True
+B059,Hidden Machine,Neha Sharma,Science,2007,True
+B060,Final Machine,Asha Das,History,2024,True

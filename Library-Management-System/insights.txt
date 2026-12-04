@@ -1,0 +1,7 @@
+LIBRARY USAGE INSIGHTS
+==============================
+- Most borrowed genre: Science (19 loans).
+- Total fines collected: Rs. 133.50.
+- Overdue loans: 32 out of 68 returned loans.
+- Average fine per overdue loan: Rs. 4.17 (std dev Rs. 2.08).
+- Loans by member type: Faculty=15, Student=65.
