@@ -97,9 +97,9 @@ Menu loop with if-elif and break, input validation with type casting, functions,
 
 ## Contributions
 
-| Team Member       | Roll Number | Contribution                |
-|-------------------|-------------|-----------------------------|
-| Namah Bhagat      | 2601730024  | To be filled by team        |
-| Ayush Ganguly     | 2601730072  | To be filled by team        |
-| Ankur Tanwar      | 2601730040  | To be filled by team        |
-| Paramjeet Yadav   | 2601730091  | To be filled by team        |
+| Team Member | Roll Number | Contribution |
+|---|---|---|
+| Namah Bhagat      | 2601730024  | Data storage and sample data: storage.py (CSV load and save) and generate_data.py (sample books, members and loans) |
+| Ayush Ganguly     | 2601730072  | Core logic and menu: models.py (classes, inheritance, library rules, recursive fine total) and main.py (menu and input validation) |
+| Ankur Tanwar      | 2601730040  | Data analysis: analysis.py (Pandas cleaning and grouping, NumPy statistics, three Matplotlib charts and insights file) |
+| Paramjeet Yadav   | 2601730091  | Testing and documentation: testing all menu options and rules, README.md, the program flowchart and the project report PDF |
